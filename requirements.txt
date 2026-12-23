@@ -60,7 +60,7 @@ matplotlib-inline==0.1.7
 mininet==2.3.0
 monotonic==1.6
 more-itertools==8.10.0
-msgpack==1.0.8
+msgpack==1.2.3
 nest-asyncio==1.6.0
 netaddr==1.2.1
 netifaces==0.11.0
